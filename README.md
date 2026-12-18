@@ -10,7 +10,7 @@ Recon → exploitation → remediation, with lessons learned.
 
 | Room | Difficulty | Key techniques | Write-up |
 |---|---|---|---|
-| Recruit | — | SSRF, LFI, SQL injection (UNION + sqlmap) | [recruit/](recruit/) |
+| Recruit | — | SSRF, LFI, SQL injection (UNION + sqlmap) | [recruit/](recruit-room/) |
 
 ---
 
